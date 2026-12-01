@@ -4,6 +4,7 @@
 *B.Tech (IIT BHU) · MBA (Systems) · 28+ Years Enterprise Leadership · Bengaluru, India*
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-vikasgupta700-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vikasgupta700/)
+[![Hugging Face](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-VikasGupta700-FFD21E?style=flat-square)](https://huggingface.co/VikasGupta700)
 [![Email](https://img.shields.io/badge/Email-vikasgupta700%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:vikasgupta700@gmail.com)
 
 ### Focus Areas
